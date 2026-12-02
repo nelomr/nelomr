@@ -86,13 +86,13 @@ Local-first plugin marketplace for Claude Code (`kolen-plugins`). Its `kolen-sdd
 <!-- ACTIVITY:START -->
 | Repository | Updated | Latest commit or release |
 | :--- | :--- | :--- |
-| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-11-30` | [`@criptonlabs/agent-apis-xrpl@0.0.2`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-xrpl%400.0.2) [feat: cover the API 0.27 decision routes in the XRPL and Solana kits](https://github.com/criptonlabs/agent-apis-sdk/commit/75d804d6652e2435b2d9eaf6f60a985f6e9c3053) |
-| [`nelomr/trace-kit`](https://github.com/nelomr/trace-kit) | `2026-11-25` | [`v0.0.13`](https://github.com/nelomr/trace-kit/releases/tag/v0.0.13) [chore(release): version packages \[skip ci\]](https://github.com/nelomr/trace-kit/commit/8dbb3541a3a876b525420d5d2f6300f312e3b10e) |
+| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-01` | [`@criptonlabs/agent-apis-xrpl@0.1.1`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-xrpl%400.1.1) [chore: version packages (#4)](https://github.com/criptonlabs/agent-apis-sdk/commit/67a058a9eac1d72bfedd0dc9d494afd85b959b1d) |
+| [`nelomr/trace-kit`](https://github.com/nelomr/trace-kit) | `2026-12-01` | [`v0.0.15`](https://github.com/nelomr/trace-kit/releases/tag/v0.0.15) [chore(release): version packages \[skip ci\]](https://github.com/nelomr/trace-kit/commit/ccf1246880c9c0c9828f9c5b79b35251f70cbd1b) |
 | [`nelomr/claude-mods`](https://github.com/nelomr/claude-mods) | `2026-10-25` | [chore: drop types field from plugin manifest](https://github.com/nelomr/claude-mods/commit/94b2a05025cd37019398a4883f4cc4d2df5aec25) |
 | [`nelomr/components-kit`](https://github.com/nelomr/components-kit) | `2026-10-24` | [feat(monorepo): introduce multi-framework architecture with vue 3 a…](https://github.com/nelomr/components-kit/commit/9f9a53795356617a11067ff3827f998ec8f4ab50) |
 | [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-10-17` | [chore(release): set initial pre-stable version 0.1.0](https://github.com/nelomr/criptofolio/commit/2f652d8bbbee54af6bd57f664039fc0abed610fc) |
 
-<sub>Updated daily by GitHub Actions. Last change: 2026-11-30 (UTC).</sub>
+<sub>Updated daily by GitHub Actions. Last change: 2026-12-02 (UTC).</sub>
 <!-- ACTIVITY:END -->
 
 ## Engineering principles
