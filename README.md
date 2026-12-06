@@ -86,13 +86,13 @@ Local-first plugin marketplace for Claude Code (`kolen-plugins`). Its `kolen-sdd
 <!-- ACTIVITY:START -->
 | Repository | Updated | Latest commit or release |
 | :--- | :--- | :--- |
-| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-05` | [`@criptonlabs/agent-apis-xrpl@0.1.1`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-xrpl%400.1.1) [feat: sign Solana payments as transaction version 1 when the API of…](https://github.com/criptonlabs/agent-apis-sdk/commit/54982b146965946b154c0eeed11284b4e14813bd) |
+| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-06` | [feat: first public release of the Criptonlabs Agent APIs SDK](https://github.com/criptonlabs/agent-apis-sdk/commit/6b6006181096df0cf9deedccdbcdd423e992a6c3) |
+| [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-12-05` | [docs: simplify pull request template and contribution flow](https://github.com/nelomr/criptofolio/commit/aa7ef5953008eea8390c212d21d9b43e1da1f448) |
 | [`nelomr/trace-kit`](https://github.com/nelomr/trace-kit) | `2026-12-02` | [`v1.1.0`](https://github.com/nelomr/trace-kit/releases/tag/v1.1.0) [chore(license): relicense TraceKit to MPL-2.0 with NOTICE](https://github.com/nelomr/trace-kit/commit/af1a6f83c6b558b0211e674c27b93f7163e24fd9) |
 | [`nelomr/claude-mods`](https://github.com/nelomr/claude-mods) | `2026-10-25` | [chore: drop types field from plugin manifest](https://github.com/nelomr/claude-mods/commit/94b2a05025cd37019398a4883f4cc4d2df5aec25) |
 | [`nelomr/components-kit`](https://github.com/nelomr/components-kit) | `2026-10-24` | [feat(monorepo): introduce multi-framework architecture with vue 3 a…](https://github.com/nelomr/components-kit/commit/9f9a53795356617a11067ff3827f998ec8f4ab50) |
-| [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-10-17` | [chore(release): set initial pre-stable version 0.1.0](https://github.com/nelomr/criptofolio/commit/2f652d8bbbee54af6bd57f664039fc0abed610fc) |
 
-<sub>Updated daily by GitHub Actions. Last change: 2026-12-05 (UTC).</sub>
+<sub>Updated daily by GitHub Actions. Last change: 2026-12-06 (UTC).</sub>
 <!-- ACTIVITY:END -->
 
 ## Engineering principles
