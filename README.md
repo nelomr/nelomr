@@ -23,7 +23,7 @@ Product Engineer with ~10 years of experience architecting production SaaS inter
 
 ### [trace-kit](https://github.com/nelomr/trace-kit)
 
-<sub>Pre-alpha, MIT</sub>
+<sub>v1.1.1, MPL 2.0</sub>
 
 Headless visualization engine for time-series and physical signals, built to pan and zoom 10⁵–10⁶ points at 60 FPS. Canvas2D and WebGL2 renderers, zero-copy Web Worker transport, LTTB and Min-Max decimation. Vue and React bindings are planned.
 
@@ -58,7 +58,7 @@ Dual-framework UI library: 14 Vue 3 and 14 React 19 components built from single
 
 ### [agent-apis-sdk](https://github.com/criptonlabs/agent-apis-sdk)
 
-<sub>Pre-release, Apache-2.0</sub>
+<sub>v0.6.0, Apache-2.0</sub>
 
 TypeScript SDK that lets AI agents query XRP Ledger and Solana data through MCP, Vercel AI SDK, Mastra and ElizaOS tools, with opt-in x402 stablecoin payments in RLUSD, USDC and EURC.
 
