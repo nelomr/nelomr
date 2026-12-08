@@ -86,13 +86,13 @@ Local-first plugin marketplace for Claude Code (`kolen-plugins`). Its `kolen-sdd
 <!-- ACTIVITY:START -->
 | Repository | Updated | Latest commit or release |
 | :--- | :--- | :--- |
-| [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-12-07` | [feat(frontend): redesign app shell with collapsible saas sidebar](https://github.com/nelomr/criptofolio/commit/79a4feedf4e4b3858981108d50d3698b1a698f7d) |
+| [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-12-08` | [`v0.2.0`](https://github.com/nelomr/criptofolio/releases/tag/v0.2.0) [chore(release): version packages (v0.2.0) (#1)](https://github.com/nelomr/criptofolio/commit/59eda5ef0c01c9992bf3c6094cfd1b03b7624922) |
+| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-07` | [`@criptonlabs/agent-apis-xrpl@0.6.0`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-xrpl%400.6.0) [chore: version packages (#5)](https://github.com/criptonlabs/agent-apis-sdk/commit/d73b7233f4e0fd772443585da093f2c32168eef5) |
 | [`nelomr/trace-kit`](https://github.com/nelomr/trace-kit) | `2026-12-07` | [`v1.1.1`](https://github.com/nelomr/trace-kit/releases/tag/v1.1.1) [chore(release): version packages \[skip ci\]](https://github.com/nelomr/trace-kit/commit/1d8c527607499e5ca49c8bd51390ab4aaf6ec567) |
-| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-06` | [`@criptonlabs/agent-apis-core@0.5.1`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-core%400.5.1) [chore: version packages (#3)](https://github.com/criptonlabs/agent-apis-sdk/commit/ffeb70e00dcec5dd350922bd5b0125395f9b3782) |
 | [`nelomr/claude-mods`](https://github.com/nelomr/claude-mods) | `2026-10-25` | [chore: drop types field from plugin manifest](https://github.com/nelomr/claude-mods/commit/94b2a05025cd37019398a4883f4cc4d2df5aec25) |
 | [`nelomr/components-kit`](https://github.com/nelomr/components-kit) | `2026-10-24` | [feat(monorepo): introduce multi-framework architecture with vue 3 a…](https://github.com/nelomr/components-kit/commit/9f9a53795356617a11067ff3827f998ec8f4ab50) |
 
-<sub>Updated daily by GitHub Actions. Last change: 2026-12-07 (UTC).</sub>
+<sub>Updated daily by GitHub Actions. Last change: 2026-12-08 (UTC).</sub>
 <!-- ACTIVITY:END -->
 
 ## Engineering principles
