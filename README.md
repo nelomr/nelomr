@@ -67,7 +67,19 @@ TypeScript SDK that lets AI agents query XRP Ledger and Solana data through MCP,
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### [agent-apis-starter](https://github.com/criptonlabs/agent-apis-starter)
+
+<sub><p align="center">
+  <a href="https://www.npmjs.com/package/@criptonlabs/agent-apis-xrpl"><img alt="@criptonlabs/agent-apis-xrpl" src="https://img.shields.io/npm/v/@criptonlabs/agent-apis-xrpl?style=flat-square&amp;logo=npm&amp;logoColor=white&amp;label=xrpl%20kit"></a>
+  <a href="https://www.npmjs.com/package/@criptonlabs/agent-apis-solana"><img alt="@criptonlabs/agent-apis-solana" src="https://img.shields.io/npm/v/@criptonlabs/agent-apis-solana?style=flat-square&amp;logo=npm&amp;logoColor=white&amp;label=solana%20kit"></a> Apache-2.0</p></sub>
+
+A template for an AI agent that answers questions about the XRP Ledger and Solana with data from the <a href="https://api.criptonlabs.com">Criptonlabs Agent APIs</a>. It uses the <a href="https://github.com/criptonlabs/agent-apis-sdk/tree/main/packages/xrpl"><code>@criptonlabs/agent-apis-xrpl</code></a> and <a href="https://github.com/criptonlabs/agent-apis-sdk/tree/main/packages/solana"><code>@criptonlabs/agent-apis-solana</code></a> kits, shows its plan and cost before any request, works with any OpenAI-compatible LLM, and, by default, pays nothing and signs nothing. The full guide is on the <a href="https://criptonlabs.com/sdk/docs/">documentation site</a>.
+`TypeScript` `MCP` `XRPL` `Solana` `x402`
+
+</td>
+<td width="50%" valign="top">
 
 ### [claude-mods](https://github.com/nelomr/claude-mods)
 
