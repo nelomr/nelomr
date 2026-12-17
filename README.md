@@ -23,7 +23,7 @@ Product Engineer with ~10 years of experience architecting production SaaS inter
 
 ### [trace-kit](https://github.com/nelomr/trace-kit)
 
-<sub>v1.1.1, MPL 2.0</sub>
+<sub>[![Release](https://img.shields.io/badge/Release-v1.1.0-0f172a?style=for-the-badge)](https://github.com/nelomr/trace-kit/releases) MPL 2.0</sub>
 
 Headless visualization engine for time-series and physical signals, built to pan and zoom 10⁵–10⁶ points at 60 FPS. Canvas2D and WebGL2 renderers, zero-copy Web Worker transport, LTTB and Min-Max decimation. Vue and React bindings are planned.
 
@@ -34,7 +34,7 @@ Headless visualization engine for time-series and physical signals, built to pan
 
 ### [criptofolio](https://github.com/nelomr/criptofolio)
 
-<sub>AGPL-3.0</sub>
+<sub>[![Release](https://img.shields.io/github/v/release/nelomr/criptofolio?style=flat-square&logo=github&label=version)](https://github.com/nelomr/criptofolio/releases/latest) AGPL-3.0</sub>
 
 Privacy-first crypto portfolio with a FIFO tax engine for the Spanish AEAT. Hexagonal architecture, SQLite and DuckDB engines, an AES-256-GCM local vault and a read-only AI advisor (Ollama or cloud).
 
