@@ -93,7 +93,7 @@ Local-first plugin marketplace for Claude Code (`kolen-plugins`). Its `kolen-sdd
 </td>
 </tr>
 <tr>
-  <td width="100%" valign="top">
+  <td width="50%" valign="top">
   
 
 ### [Nolishido Core](https://github.com/nelomr/nolishido)
