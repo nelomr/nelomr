@@ -92,6 +92,23 @@ Local-first plugin marketplace for Claude Code (`kolen-plugins`). Its `kolen-sdd
 
 </td>
 </tr>
+<tr>
+  <td width="100%" valign="top">
+  
+
+### [Nolishido Core](https://github.com/nelomr/nolishido)
+<sub>[![crates.io](https://img.shields.io/crates/v/nolishido-shell?style=flat-square)](https://crates.io/crates/nolishido-shell), MPL-2.0</sub>
+
+A desktop app that lives in the system tray needs the same groundwork every time. This core provides it
+once, as a Rust library crate, so an app only supplies its icons, its Tauri context and its own commands.
+
+A neutral Tauri desktop shell library, with the UI and pack packages that go with it.
+
+
+`TypeScript` `rust` `Tauri v2.0`
+
+</td>
+</tr>
 </table>
 
 ## Recent activity
