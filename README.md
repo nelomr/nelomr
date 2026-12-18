@@ -23,7 +23,7 @@ Product Engineer with ~10 years of experience architecting production SaaS inter
 
 ### [trace-kit](https://github.com/nelomr/trace-kit)
 
-<sub>[![Release](https://img.shields.io/badge/Release-v1.1.0-0f172a?style=for-the-badge)](https://github.com/nelomr/trace-kit/releases) MPL 2.0</sub>
+<sub>[![version](https://img.shields.io/github/v/release/nelomr/trace-kit?style=flat-square&logo=github&label=version)](https://github.com/nelomr/trace-kit/releases/latest) MPL 2.0</sub>
 
 Headless visualization engine for time-series and physical signals, built to pan and zoom 10⁵–10⁶ points at 60 FPS. Canvas2D and WebGL2 renderers, zero-copy Web Worker transport, LTTB and Min-Max decimation. Vue and React bindings are planned.
 
@@ -34,7 +34,7 @@ Headless visualization engine for time-series and physical signals, built to pan
 
 ### [criptofolio](https://github.com/nelomr/criptofolio)
 
-<sub>[![Release](https://img.shields.io/github/v/release/nelomr/criptofolio?style=flat-square&logo=github&label=version)](https://github.com/nelomr/criptofolio/releases/latest) AGPL-3.0</sub>
+<sub>[![version](https://img.shields.io/github/v/release/nelomr/criptofolio?style=flat-square&logo=github&label=version)](https://github.com/nelomr/criptofolio/releases/latest) AGPL-3.0</sub>
 
 Privacy-first crypto portfolio with a FIFO tax engine for the Spanish AEAT. Hexagonal architecture, SQLite and DuckDB engines, an AES-256-GCM local vault and a read-only AI advisor (Ollama or cloud).
 
@@ -47,7 +47,7 @@ Privacy-first crypto portfolio with a FIFO tax engine for the Spanish AEAT. Hexa
 
 ### [components-kit](https://github.com/nelomr/components-kit)
 
-<sub>MIT, <a href="https://nelomr.github.io/components-kit/">live Storybook</a></sub>
+<sub>[![version](https://img.shields.io/github/v/tag/nelomr/components-kit?style=flat-square&logo=github&label=version)](https://github.com/nelomr/components-kit/tags) MIT, [live Storybook](https://nelomr.github.io/components-kit/)</sub>
 
 Dual-framework UI library: 14 Vue 3 and 14 React 19 components built from single-source SCSS, WCAG 2.1 AA compliant and fully tree-shakeable.
 
@@ -58,10 +58,7 @@ Dual-framework UI library: 14 Vue 3 and 14 React 19 components built from single
 
 ### [agent-apis-sdk](https://github.com/criptonlabs/agent-apis-sdk)
 
-<sub> <a href="https://www.npmjs.com/package/@criptonlabs/agent-apis-core"><img alt="@criptonlabs/agent-apis-core" src="https://img.shields.io/npm/v/@criptonlabs/agent-apis-core?style=flat-square&logo=npm&logoColor=white&label=core"></a>
-<a href="https://www.npmjs.com/package/@criptonlabs/agent-apis-xrpl"><img alt="@criptonlabs/agent-apis-xrpl" src="https://img.shields.io/npm/v/@criptonlabs/agent-apis-xrpl?style=flat-square&amp;logo=npm&amp;logoColor=white&amp;label=xrpl%20kit"></a>
-  <a href="https://www.npmjs.com/package/@criptonlabs/agent-apis-solana"><img alt="@criptonlabs/agent-apis-solana" src="https://img.shields.io/npm/v/@criptonlabs/agent-apis-solana?style=flat-square&amp;logo=npm&amp;logoColor=white&amp;label=solana%20kit"></a>
-Apache-2.0</sub>
+<sub>[![@criptonlabs/agent-apis-core](https://img.shields.io/npm/v/@criptonlabs/agent-apis-core?style=flat-square&logo=npm&logoColor=white&label=core)](https://www.npmjs.com/package/@criptonlabs/agent-apis-core) [![@criptonlabs/agent-apis-xrpl](https://img.shields.io/npm/v/@criptonlabs/agent-apis-xrpl?style=flat-square&logo=npm&logoColor=white&label=xrpl%20kit)](https://www.npmjs.com/package/@criptonlabs/agent-apis-xrpl) [![@criptonlabs/agent-apis-solana](https://img.shields.io/npm/v/@criptonlabs/agent-apis-solana?style=flat-square&logo=npm&logoColor=white&label=solana%20kit)](https://www.npmjs.com/package/@criptonlabs/agent-apis-solana) Apache-2.0</sub>
 
 TypeScript SDK that lets AI agents query XRP Ledger and Solana data through MCP, Vercel AI SDK, Mastra and ElizaOS tools, with opt-in x402 stablecoin payments in RLUSD, USDC and EURC.
 
@@ -74,9 +71,10 @@ TypeScript SDK that lets AI agents query XRP Ledger and Solana data through MCP,
 
 ### [agent-apis-starter](https://github.com/criptonlabs/agent-apis-starter)
 
-<sub>v0.3.1, Apache-2.0</sub>
+<sub>[![version](https://img.shields.io/github/v/release/criptonlabs/agent-apis-starter?style=flat-square&logo=github&label=version)](https://github.com/criptonlabs/agent-apis-starter/releases/latest) Apache-2.0</sub>
 
-A template for an AI agent that answers questions about the XRP Ledger and Solana with data from the <a href="https://api.criptonlabs.com">Criptonlabs Agent APIs</a>. It uses the <a href="https://github.com/criptonlabs/agent-apis-sdk/tree/main/packages/xrpl"><code>@criptonlabs/agent-apis-xrpl</code></a> and <a href="https://github.com/criptonlabs/agent-apis-sdk/tree/main/packages/solana"><code>@criptonlabs/agent-apis-solana</code></a> kits, shows its plan and cost before any request, works with any OpenAI-compatible LLM, and, by default, pays nothing and signs nothing. The full guide is on the <a href="https://criptonlabs.com/sdk/docs/">documentation site</a>.
+A template for an AI agent that answers questions about the XRP Ledger and Solana with data from the [Criptonlabs Agent APIs](https://api.criptonlabs.com). It uses the [`@criptonlabs/agent-apis-xrpl`](https://github.com/criptonlabs/agent-apis-sdk/tree/main/packages/xrpl) and [`@criptonlabs/agent-apis-solana`](https://github.com/criptonlabs/agent-apis-sdk/tree/main/packages/solana) kits, shows its plan and cost before any request, works with any OpenAI-compatible LLM, and, by default, pays nothing and signs nothing. The full guide is on the [documentation site](https://criptonlabs.com/sdk/docs/).
+
 `TypeScript` `MCP` `XRPL` `Solana` `x402`
 
 </td>
@@ -93,17 +91,15 @@ Local-first plugin marketplace for Claude Code (`kolen-plugins`). Its `kolen-sdd
 </td>
 </tr>
 <tr>
-  <td width="50%" valign="top">
-  
+<td colspan="2" valign="top">
 
 ### [Nolishido Core](https://github.com/nelomr/nolishido)
-<sub>[![crates.io](https://img.shields.io/crates/v/nolishido-shell?style=flat-square)](https://crates.io/crates/nolishido-shell), MPL-2.0</sub>
 
-A desktop app that lives in the system tray needs the same groundwork every time. This core provides it
-once, as a Rust library crate, so an app only supplies its icons, its Tauri context and its own commands.
+<sub>[![crates.io](https://img.shields.io/crates/v/nolishido-shell?style=flat-square&logo=rust)](https://crates.io/crates/nolishido-shell) MPL-2.0</sub>
+
+A desktop app that lives in the system tray needs the same groundwork every time. This core provides it once, as a Rust library crate, so an app only supplies its icons, its Tauri context and its own commands.
 
 A neutral Tauri desktop shell library, with the UI and pack packages that go with it.
-
 
 `TypeScript` `rust` `Tauri v2.0`
 
