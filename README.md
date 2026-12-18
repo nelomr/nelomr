@@ -106,7 +106,7 @@ A desktop app that lives in the system tray needs the same groundwork every time
 
 A neutral Tauri desktop shell library, with the UI and pack packages that go with it.
 
-`TypeScript` `rust` `Tauri v2.0`
+`TypeScript` `Rust` `Tauri v2.0`
 
 </td>
 </tr>
