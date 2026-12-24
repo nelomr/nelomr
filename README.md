@@ -117,13 +117,13 @@ A neutral Tauri desktop shell library, with the UI and pack packages that go wit
 <!-- ACTIVITY:START -->
 | Repository | Updated | Latest commit or release |
 | :--- | :--- | :--- |
-| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-23` | [`@criptonlabs/agent-apis-xrpl@0.7.3`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-xrpl%400.7.3) [chore: version packages (#12)](https://github.com/criptonlabs/agent-apis-sdk/commit/e9cf29445a0c8a2d58fb0be2f4e256aff84a242e) |
-| [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-12-22` | [`v0.5.0`](https://github.com/nelomr/criptofolio/releases/tag/v0.5.0) [feat(advisor): add quality evaluation harness, safety guardrails, a…](https://github.com/nelomr/criptofolio/commit/90f47def784b65dde94fb29f72f5658514d2dfb6) |
+| [`criptonlabs/agent-apis-sdk`](https://github.com/criptonlabs/agent-apis-sdk) | `2026-12-24` | [`@criptonlabs/agent-apis-xrpl@0.7.4`](https://github.com/criptonlabs/agent-apis-sdk/releases/tag/%40criptonlabs/agent-apis-xrpl%400.7.4) [chore: version packages (#13)](https://github.com/criptonlabs/agent-apis-sdk/commit/ef94fb3960d912466ea9a1046413733b0b28bdb4) |
+| [`nelomr/criptofolio`](https://github.com/nelomr/criptofolio) | `2026-12-23` | [`v0.6.0`](https://github.com/nelomr/criptofolio/releases/tag/v0.6.0) [chore(release): version packages (v0.6.0) (#5)](https://github.com/nelomr/criptofolio/commit/6820dc62d6c5eeebfce2462dffddfed36b75e00c) |
 | [`nelomr/trace-kit`](https://github.com/nelomr/trace-kit) | `2026-12-07` | [`v1.1.1`](https://github.com/nelomr/trace-kit/releases/tag/v1.1.1) [chore(release): version packages \[skip ci\]](https://github.com/nelomr/trace-kit/commit/1d8c527607499e5ca49c8bd51390ab4aaf6ec567) |
 | [`nelomr/claude-mods`](https://github.com/nelomr/claude-mods) | `2026-10-25` | [chore: drop types field from plugin manifest](https://github.com/nelomr/claude-mods/commit/94b2a05025cd37019398a4883f4cc4d2df5aec25) |
 | [`nelomr/components-kit`](https://github.com/nelomr/components-kit) | `2026-10-24` | [feat(monorepo): introduce multi-framework architecture with vue 3 a…](https://github.com/nelomr/components-kit/commit/9f9a53795356617a11067ff3827f998ec8f4ab50) |
 
-<sub>Updated daily by GitHub Actions. Last change: 2026-12-23 (UTC).</sub>
+<sub>Updated daily by GitHub Actions. Last change: 2026-12-24 (UTC).</sub>
 <!-- ACTIVITY:END -->
 
 ## Engineering principles
