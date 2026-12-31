@@ -5,6 +5,7 @@
 </picture>
 
 <p align="center">
+  <a href="https://nolishido.com"><kbd>&nbsp;Nolishido&nbsp;</kbd></a>&nbsp;
   <a href="https://criptonlabs.com"><kbd>&nbsp;Criptonlabs&nbsp;</kbd></a>&nbsp;
   <a href="https://criptofolio.criptonlabs.com/"><kbd>&nbsp;Criptofolio&nbsp;</kbd></a>&nbsp;
   <a href="https://nelomr.github.io/components-kit/"><kbd>&nbsp;Storybook hub&nbsp;</kbd></a>
